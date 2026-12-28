@@ -1,0 +1,37 @@
+name: coffee_inventory
+description: "Coffee Warehouse Inventory & POS System"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  drift: ^2.22.1
+  sqlite3_flutter_libs: ^0.5.28
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+  intl: 0.20.3
+  google_fonts: ^6.2.1
+  uuid: ^4.5.1
+  file_selector: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.22.1
+  build_runner: ^2.4.14
+  riverpod_generator: ^2.6.2
+  custom_lint:
+  riverpod_lint: ^2.6.2
+
+flutter:
+  uses-material-design: true
